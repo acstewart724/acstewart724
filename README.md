@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi 🙂
+
+Currently...
+- Working as a data engineer / data analyst at Face Reality Skincare
+- Collaborating with my husband on a new project in our free time
+- Training for an Ironman
 
 <!--
 **acstewart724/acstewart724** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
